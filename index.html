@@ -1,96 +1,244 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BravoMilitar | Treinamento para Bombeiro Militar</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PRONTIDÃO — Preparatório para Bombeiro Militar</title>
+<meta name="description" content="Treinamento completo para concursos de Bombeiro Militar: TAF, prova teórica, psicotécnico e curso de formação. Guias, cronogramas e acompanhamento.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><circle cx=%2216%22 cy=%2216%22 r=%2216%22 fill=%22%23c8102e%22/></svg>">
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-    <header class="navbar">
-        <div class="logo">
-            <i class="fa-solid fa-fire-flame-curved logo-icon"></i>
-            <span>BRAVO<b>MILITAR</b></span>
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="brand">
+      <span class="siren-mark"></span>
+      <span class="brand-name">PRONTID<span>Ã</span>O</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Início</a></li>
+      <li><a href="taf.html">TAF</a></li>
+      <li><a href="prova.html">Prova Teórica</a></li>
+      <li><a href="cronograma.html">Cronograma</a></li>
+    </ul>
+    <a href="cronograma.html" class="nav-cta">Começar preparação</a>
+    <button class="nav-toggle" aria-label="Abrir menu">☰</button>
+  </nav>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-grid" aria-hidden="true"></div>
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="container hero-content">
+      <div>
+        <div class="hero-status"><span class="dot"></span> STATUS: TREINAMENTO EM ANDAMENTO</div>
+        <h1>Sua vaga no<br><em>quartel</em> começa<br>na disciplina.</h1>
+        <p class="hero-sub">Um preparatório completo para concursos de Bombeiro Militar: teste físico, prova teórica, psicotécnico e curso de formação — tudo em um plano só, do jeito que quartel exige.</p>
+        <div class="hero-actions">
+          <a href="cronograma.html" class="btn btn-primary">Ver cronograma de treino</a>
+          <a href="taf.html" class="btn btn-ghost">Guia do TAF →</a>
         </div>
-        <nav>
-            <ul class="nav-links">
-                <li><a href="#home" class="active">Início</a></li>
-                <li><a href="#guias">Guias de Treino</a></li>
-                <li><a href="#modulos">Módulos</a></li>
-                <li><a href="#simulados">Simulados</a></li>
-            </ul>
-        </nav>
-        <a href="#modulos" class="btn-primary">Começar Agora</a>
-    </header>
-
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <span class="badge">Sua Farda Te Espera</span>
-            <h1>Prepare-se para se tornar um <span>Bombeiro Militar</span></h1>
-            <p>Treinamentos físicos (TAF), simulados teóricos e rotinas táticas desenvolvidas por especialistas para garantir sua aprovação.</p>
-            <div class="hero-buttons">
-                <a href="#guias" class="btn-primary">Explorar Guias <i class="fa-solid fa-arrow-right"></i></a>
-                <a href="#modulos" class="btn-secondary">Conhecer Módulos</a>
-            </div>
+      </div>
+      <div class="hero-panel">
+        <div class="hero-panel-title">
+          <span>PAINEL DE PRONTIDÃO</span>
+          <span data-clock>00:00:00</span>
         </div>
-        <div class="hero-image-container">
-            <div class="glass-card">
-                <img src="Fotos/Image01.png" alt="Treinamento Bombeiro Militar" class="hero-img">
-            </div>
+        <div class="stat-row">
+          <span class="stat-label">Etapas do concurso</span>
+          <span class="stat-num">04</span>
         </div>
-    </section>
-
-    <section id="guias" class="section">
-        <div class="section-title">
-            <h2>Guias de Preparação</h2>
-            <p>Acesse o conteúdo essencial focado nos pilares da aprovação.</p>
+        <div class="stat-row">
+          <span class="stat-label">Semanas de plano</span>
+          <span class="stat-num">12</span>
         </div>
-
-        <div class="cards-grid">
-            <a href="#" class="card">
-                <div class="card-img-wrapper">
-                    <img src="Fotos/Image02.png" alt="Preparação Física TAF">
-                </div>
-                <div class="card-content">
-                    <i class="fa-solid fa-person-running card-icon"></i>
-                    <h3>Guia do TAF</h3>
-                    <p>Planilhas de corrida, barra fixa, natação e flexões focadas no edital.</p>
-                    <span class="card-link">Acessar Guia <i class="fa-solid fa-chevron-right"></i></span>
-                </div>
-            </a>
-
-            <a href="#" class="card">
-                <div class="card-img-wrapper">
-                    <img src="Fotos/Image03.png" alt="Legislação e Teoria">
-                </div>
-                <div class="card-content">
-                    <i class="fa-solid fa-book-mobi card-icon"></i>
-                    <h3>Estudo Teórico</h3>
-                    <p>Português, matemática, raciocínio lógico e legislação específica.</p>
-                    <span class="card-link">Acessar Guia <i class="fa-solid fa-chevron-right"></i></span>
-                </div>
-            </a>
-
-            <a href="#" class="card">
-                <div class="card-img-wrapper">
-                    <img src="Fotos/Image04.png" alt="Primeiros Socorros">
-                </div>
-                <div class="card-content">
-                    <i class="fa-solid fa-kit-medical card-icon"></i>
-                    <h3>Nocões de APH</h3>
-                    <p>Atendimento pré-hospitalar e resgate: conteúdos práticos e teóricos.</p>
-                    <span class="card-link">Acessar Guia <i class="fa-solid fa-chevron-right"></i></span>
-                </div>
-            </a>
+        <div class="stat-row">
+          <span class="stat-label">Guias disponíveis</span>
+          <span class="stat-num">03</span>
         </div>
-    </section>
+        <div class="stat-row">
+          <span class="stat-label">Acesso</span>
+          <span class="stat-num" style="color:var(--ok); font-size:15px;">GRATUITO</span>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <footer>
-        <p>&copy; 2026 BravoMilitar. Todos os direitos reservados. Foco, Força e Fé.</p>
-    </footer>
+  <div class="hazard" aria-hidden="true"></div>
 
-    <script src="script.js"></script>
+  <!-- PILARES / ETAPAS -->
+  <section id="etapas">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">O caminho até a farda</div>
+        <h2>Quatro etapas. Um único preparo.</h2>
+        <p>O concurso de Bombeiro Militar avalia corpo, mente e caráter, nessa ordem de exigência. Prepare cada etapa sem deixar nenhuma para depois.</p>
+      </div>
+    </div>
+    <div class="container">
+      <div class="pillars">
+        <div class="pillar reveal reveal-delay-1">
+          <div class="pillar-index">01 / EDITAL</div>
+          <h3>Leitura do edital</h3>
+          <p>Entenda requisitos, cronograma oficial, índices mínimos e documentação antes de treinar qualquer coisa.</p>
+          <a href="prova.html" class="pillar-link">Ver guia <span class="arrow">→</span></a>
+        </div>
+        <div class="pillar reveal reveal-delay-2">
+          <div class="pillar-index">02 / TAF</div>
+          <h3>Teste de Aptidão Física</h3>
+          <p>Corrida, barra fixa, flexões e abdominais com os índices mais cobrados pelos corpos de bombeiros estaduais.</p>
+          <a href="taf.html" class="pillar-link">Ver guia <span class="arrow">→</span></a>
+        </div>
+        <div class="pillar reveal reveal-delay-3">
+          <div class="pillar-index">03 / PROVA TEÓRICA</div>
+          <h3>Conhecimentos gerais</h3>
+          <p>Português, matemática, direito constitucional e administrativo, atualidades — com plano de estudo por semana.</p>
+          <a href="prova.html" class="pillar-link">Ver guia <span class="arrow">→</span></a>
+        </div>
+        <div class="pillar reveal reveal-delay-4">
+          <div class="pillar-index">04 / FORMAÇÃO</div>
+          <h3>Curso de formação</h3>
+          <p>Disciplina de caserna, hierarquia, primeiros socorros e combate a incêndio: o que esperar quando a farda chegar.</p>
+          <a href="cronograma.html" class="pillar-link">Ver cronograma <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEDIA / SOBRE -->
+  <section id="sobre">
+    <div class="container">
+      <div class="media-grid">
+        <div class="reveal">
+          <div class="media-frame">
+            <img src="Fotos/Image01.png" alt="Treinamento físico de candidatos a bombeiro militar" onerror="this.parentElement.innerHTML='<div class=&quot;media-placeholder&quot;>Fotos/Image01.png<br>Coloque aqui uma foto de treinamento</div>'">
+            <span class="media-caption">Treino de pista — turma matutina</span>
+          </div>
+        </div>
+        <div class="reveal reveal-delay-2">
+          <div class="eyebrow">Por que a PRONTIDÃO</div>
+          <h2 style="font-size:34px; margin-bottom:18px;">Feito por quem entende o peso da farda.</h2>
+          <p style="color:var(--text); opacity:.85; font-size:15.5px;">Reunimos os índices oficiais mais cobrados, os temas que mais caem na prova teórica e uma rotina de treino progressiva — para que sua preparação tenha direção, não improviso.</p>
+          <p style="color:var(--text); opacity:.85; font-size:15.5px;">Sem fórmulas mágicas. Só o que funciona: constância, técnica e um plano que você consegue seguir.</p>
+          <a href="cronograma.html" class="btn btn-primary" style="margin-top:10px;">Iniciar meu plano de 12 semanas</a>
+        </div>
+      </div>
+
+      <div class="stats-strip">
+        <div class="stat reveal">
+          <div class="num"><span data-count="12" data-suffix="">0</span></div>
+          <div class="cap">Corridas de 12 min mapeadas</div>
+        </div>
+        <div class="stat reveal reveal-delay-1">
+          <div class="num"><span data-count="40" data-suffix="+">0</span></div>
+          <div class="cap">Exercícios de TAF detalhados</div>
+        </div>
+        <div class="stat reveal reveal-delay-2">
+          <div class="num"><span data-count="9" data-suffix="">0</span></div>
+          <div class="cap">Matérias da prova teórica</div>
+        </div>
+        <div class="stat reveal reveal-delay-3">
+          <div class="num"><span data-count="12" data-suffix=" sem.">0</span></div>
+          <div class="cap">Duração do cronograma completo</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIAS -->
+  <section id="guias">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">Guias completos</div>
+        <h2>Estude cada frente com clareza.</h2>
+        <p>Três guias independentes, pensados para quem está começando do zero ou revisando a reta final.</p>
+      </div>
+      <div class="guide-grid">
+        <div class="guide-card reveal">
+          <div class="eyebrow">Físico</div>
+          <h3>Guia do TAF</h3>
+          <p>Índices por exercício, técnica de execução e uma progressão de treino para não estagnar.</p>
+          <a href="taf.html" class="pillar-link">Abrir guia <span class="arrow">→</span></a>
+        </div>
+        <div class="guide-card reveal reveal-delay-1">
+          <div class="eyebrow">Teórico</div>
+          <h3>Guia da Prova</h3>
+          <p>As matérias que mais aparecem nos editais e como distribuir seu tempo de estudo por semana.</p>
+          <a href="prova.html" class="pillar-link">Abrir guia <span class="arrow">→</span></a>
+        </div>
+        <div class="guide-card reveal reveal-delay-2">
+          <div class="eyebrow">Rotina</div>
+          <h3>Cronograma de 12 semanas</h3>
+          <p>Um plano semana a semana com checklist interativo para acompanhar sua evolução.</p>
+          <a href="cronograma.html" class="pillar-link">Abrir cronograma <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-band" style="border-bottom:none; padding-bottom:0;">
+    <div class="hero-glow" aria-hidden="true" style="top:auto; bottom:-30%; right:auto; left:20%;"></div>
+    <div class="container" style="position:relative; z-index:2;">
+      <div class="reveal">
+        <div class="eyebrow" style="justify-content:center;">Sem desculpa, sem improviso</div>
+        <h2>A prontidão se treina<br>antes do apito tocar.</h2>
+        <p>Comece hoje com o cronograma de 12 semanas e chegue ao dia da prova sabendo exatamente o que fazer.</p>
+        <div class="cta-actions">
+          <a href="cronograma.html" class="btn btn-primary">Ver cronograma completo</a>
+          <a href="taf.html" class="btn btn-ghost">Começar pelo TAF</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand" style="margin-bottom:16px; display:inline-flex;">
+          <span class="siren-mark"></span>
+          <span class="brand-name">PRONTID<span>Ã</span>O</span>
+        </a>
+        <p>Preparatório independente para concursos de Bombeiro Militar. Conteúdo educacional — consulte sempre o edital oficial do seu estado.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Guias</h5>
+        <ul>
+          <li><a href="taf.html">Teste físico (TAF)</a></li>
+          <li><a href="prova.html">Prova teórica</a></li>
+          <li><a href="cronograma.html">Cronograma</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Site</h5>
+        <ul>
+          <li><a href="index.html#etapas">Etapas do concurso</a></li>
+          <li><a href="index.html#sobre">Sobre</a></li>
+          <li><a href="index.html#guias">Guias</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contato</h5>
+        <ul>
+          <li><a href="mailto:contato@prontidao.com.br">contato@prontidao.com.br</a></li>
+          <li><a href="#">@prontidao.treinamento</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 PRONTIDÃO — Preparatório para Bombeiro Militar</span>
+      <span>Feito para quem não recua.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
 </body>
 </html>
